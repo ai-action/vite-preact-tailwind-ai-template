@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@ai-sdk/react": "4.0.191",
-    "ai": "7.0.185",
+    "ai": "7.0.186",
     "clsx": "2.1.1",
     "preact": "11.2.0",
     "workers-ai-provider": "4.0.1",
